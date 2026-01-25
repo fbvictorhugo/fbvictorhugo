@@ -12,9 +12,8 @@ Acredito em código bem pensado, colaboração e em tecnologia aplicada de forma
 
 `Android · Kotlin · Java · Automation · Community · Mobile · Software Engineering · Internet of Things`
 
-💼 LinkedIn:  https://www.linkedin.com/in/fbvictorhugo
+💼 LinkedIn:  [in/fbvictorhugo](https://www.linkedin.com/in/fbvictorhugo)
 
-📂 GitHub: https://github.com/fbvictorhugo
 
 ## 📱 Google Play Store
 Aplicativos independentes criados e desenvolvidos por mim.
